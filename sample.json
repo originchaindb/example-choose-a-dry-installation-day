@@ -1,0 +1,20 @@
+[
+  {
+    "id": "A",
+    "day_no": 1,
+    "rain_mm": 0,
+    "crew": 0
+  },
+  {
+    "id": "B",
+    "day_no": 2,
+    "rain_mm": 5,
+    "crew": 1
+  },
+  {
+    "id": "C",
+    "day_no": 3,
+    "rain_mm": 0,
+    "crew": 1
+  }
+]
