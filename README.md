@@ -1,6 +1,6 @@
 # Choose a dry installation day
 
-**Outdoor advertising** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3808) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#choose-a-dry-installation-day)
+**Outdoor advertising** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3808)
 
 **When might a team put up a paper poster?** A poster team wants a dry day with staff available. A weather feed and a crew calendar answer different parts of that question.
 
